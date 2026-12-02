@@ -1,0 +1,20 @@
+PRIYA NAIR
+Data Engineer
+priya.nair@example.com | Bengaluru, India
+
+SUMMARY
+Data engineer with 4 years of experience building batch pipelines with Python, SQL and AWS.
+
+SKILLS
+Python, SQL, AWS Glue, Amazon Redshift, Apache Airflow, pandas
+
+EXPERIENCE
+Data Engineer, Cobalt Data (2021-Present)
+- Wrote Python ETL jobs that load 500 GB of data daily into Redshift.
+- Scheduled and monitored pipelines with Airflow.
+
+SQL Developer, Meridian Finance (2020-2021)
+- Optimised reporting queries and stored procedures.
+
+EDUCATION
+B.Tech Information Technology, Demo Institute, 2020

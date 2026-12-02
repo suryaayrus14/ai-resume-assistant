@@ -1,0 +1,8 @@
+John Doe is a Senior Java Backend Developer with 6 years of experience in building secure, high-volume REST APIs and microservices on AWS. He possesses skills in Java 17, Spring Boot, REST APIs, Microservices, AWS (EC2, S3, Lambda), SQL, and Docker.
+
+**Experience:**
+- Senior Java Developer at Northwind Systems (2021-Present): Designed Spring Boot microservices processing 2 million payments daily and reduced SQL query time by 40%.
+- Java Developer at BlueRiver Tech (2018-2021): Built REST APIs for web and mobile clients and containerized services with Docker for deployment on AWS EC2.
+
+**Education:**
+B.E. in Computer Science from Example Institute of Technology, 2018.

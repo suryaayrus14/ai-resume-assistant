@@ -1,0 +1,21 @@
+Candidates with AWS experience:
+
+1. David Kim
+   - Experience: Lead Backend Engineer at Harbor Commerce (2019-Present)
+   - Skills: Java, Spring Boot, Microservices, Kafka, Docker, Kubernetes, MySQL, AWS
+   - Details: Led a team of engineers to migrate a monolith to 12 Spring Boot microservices. Operated Kubernetes clusters on AWS with zero-downtime deployments.
+
+2. John Doe
+   - Experience: Senior Java Developer at Northwind Systems
+   - Skills: Java 17, Spring Boot, REST APIs, Microservices, AWS (EC2, S3, Lambda)
+   - Details: 5 years of experience building secure, high-volume REST APIs and microservices on AWS. Containerised services with Docker and deployed them on AWS EC2.
+
+3. Priya Nair
+   - Experience: Data Engineer at Cobalt
+   - Skills: Python, SQL, AWS Glue, Amazon Redshift, Apache Airflow
+   - Details: 4 years of experience building batch pipelines with Python, SQL and AWS.
+
+4. Sam Wilson
+   - Experience: DevOps Engineer at CloudNine Ltd (2021-Present)
+   - Skills: Docker, Kubernetes, Terraform, AWS, Jenkins, Linux, Python scripting
+   - Details: Automated AWS infrastructure with Terraform across 3 environments.

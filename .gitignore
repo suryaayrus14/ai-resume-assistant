@@ -1,0 +1,24 @@
+# Secrets - never commit API keys
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large files: upload the demo video to YouTube or Google Drive and link it in the README
+*.mp4
+*.mov
+*.mkv

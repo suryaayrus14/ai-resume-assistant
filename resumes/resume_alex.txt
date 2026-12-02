@@ -1,0 +1,20 @@
+ALEX MORGAN
+Machine Learning Engineer
+alex.morgan@example.com | Toronto, Canada
+
+SUMMARY
+Machine learning engineer with 4 years of experience training and deploying prediction models in Python.
+
+SKILLS
+Python, Machine Learning, scikit-learn, TensorFlow, pandas, SQL
+
+EXPERIENCE
+Machine Learning Engineer, Orbit Analytics (2022-Present)
+- Trained a churn-prediction model in Python that improved retention by 12 percent.
+- Built feature pipelines with pandas and SQL.
+
+Data Analyst, Granite Retail (2020-2022)
+- Created dashboards and statistical reports for the sales team.
+
+EDUCATION
+M.S. Data Science, Demo University, 2020
